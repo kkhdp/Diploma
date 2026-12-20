@@ -2,18 +2,22 @@
 
 **Development of Lightweight Neural Encoding of Sparse EEG Signals for Efficient Representation and Reconstruction**
 
-This is the shared workspace for the EEG diploma project. The project compares lightweight neural reconstruction of artificially masked EEG samples with linear interpolation and evaluates reconstruction accuracy and encoding efficiency.
+We will test when a small encoder–decoder can recover missing EEG time samples more accurately than linear interpolation. Both methods will see the same gaps on the same held-out participants. We will compare waveform error, band power and the cost of encoding and reconstruction.
+
+## Assignment 1
+
+**Start with the [task board](TASKS.md)** for the current status and next steps. Use the [assignment checklist](ASSIGNMENT.md) to check the report against the course brief. The immediate deliverable is the report. Model training comes later.
 
 | Material | Where to find it |
 | --- | --- |
-| Live Lab 1 report, diploma outline, Chapter 1 notes, and prompt log | [Working Google Doc](https://docs.google.com/document/d/1ehrAYaSyI3NYFJ8N1XElbJNhfu2KGjoUf9pL_lOBOMI/edit) |
-| Offline copy of the Lab 1 working report | [PDF snapshot](Lab1_Kapysh_Kuantayev.pdf) |
+| Current report | Open the Google Doc shared directly with the pair. Search Drive for `Assi#1_Kapysh_Kuantayev_IIoT2402`. |
+| Earlier working copy | [PDF snapshot](Lab1_Kapysh_Kuantayev.pdf) predates the Q4 pilot and the Q6–Q8 discussion drafts. |
 | Source papers and dataset | [Research materials](RESEARCH.md) |
 | Shared instructions for both assistants | [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) |
 
 ## Working together
 
-Continue drafting and editing in the live Google Doc. Use this repository for shared research materials, method decisions, and experiment code as it is developed. The PDF is a snapshot for offline reference. If it differs from Google Docs, use the live version.
+Edit the live Google Doc. It takes precedence over the PDF. If the report is missing from Drive, ask your partner to share it directly. GitHub access and Google Docs access are separate. Keep the editable link, individual responses and course materials out of public commits.
 
 For repository changes, open your local checkout in Codex or Claude Code. Pull from `main` before starting, make changes on a branch, and open a pull request when ready to share. Record decisions in the repository so both assistants can pick them up. For work in Claude chat, start with this README and provide the relevant files or connect the repository if your Claude plan supports it.
 
