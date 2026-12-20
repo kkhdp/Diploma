@@ -8,3 +8,9 @@ CLAUDE.local.md
 /data/
 /checkpoints/
 /tmp/
+
+# Local course materials and report exports
+/private/
+/output/
+/Assignment_1_Claude_handoff.txt
+/Assi*Prompt*Diploma.pdf
